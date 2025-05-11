@@ -1,6 +1,6 @@
 ### Sign-up
  
-1. Go to the [InsideJob homepage](https://insidejob.example.com).
+1. Go to the [InsideJob homepage](https://insidejob.linux123123.com/).
 2. Click **Sign Up** at the top right.
 3. Fill in your name, email, and password.
 4. Click **Create Account**.
